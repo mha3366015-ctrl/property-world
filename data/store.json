@@ -1,0 +1,1621 @@
+{
+  "owner": null,
+  "draft": {
+    "business": {
+      "name": "Property World",
+      "tagline": "Real Estate Advisory & Listings",
+      "category": "Real Estate Agency",
+      "locationLabel": "Okara, Punjab, Pakistan",
+      "address": "Okara, Punjab, Pakistan — add exact street address in Admin",
+      "addressIsPlaceholder": true,
+      "phone": "",
+      "phoneIsPlaceholder": true,
+      "whatsapp": "",
+      "email": "",
+      "emailIsPlaceholder": true,
+      "officeHours": "Mon – Sat, 9:00 AM – 6:00 PM",
+      "googleMapsUrl": "https://maps.app.goo.gl/d17z3wtuTgh1Udpa9",
+      "latitude": 30.793537,
+      "longitude": 73.466032,
+      "socialLinks": {
+        "facebook": "",
+        "instagram": "",
+        "youtube": "",
+        "linkedin": ""
+      }
+    },
+    "hero": {
+      "kicker": "Trusted Property Advisory in Okara",
+      "headingLine1": "Find Your Ideal",
+      "headingAccent": "Property Today",
+      "subtitle": "Explore residential homes, commercial spaces, and investment opportunities across Okara and nearby communities with transparent local guidance.",
+      "primaryCtaText": "Explore Properties",
+      "secondaryCtaText": "Book Consultation",
+      "backgroundImage": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+      "trustCaption": "Serving buyers, sellers & investors in Okara, Punjab",
+      "badgeTitle": "Verified",
+      "badgeSubtitle": "Local Guidance",
+      "showBadge": true
+    },
+    "servicesHeading": {
+      "kicker": "Our Services",
+      "title": "What We",
+      "highlight": "Offer",
+      "subtitle": "Comprehensive real estate solutions tailored to your goals in Okara."
+    },
+    "propertiesHeading": {
+      "kicker": "Featured Listings",
+      "title": "Our Featured",
+      "highlight": "Properties",
+      "subtitle": "Sample showcase listings ready for the owner to replace with active inventory and verified pricing."
+    },
+    "ctaBanner": {
+      "kicker": "Ready to Move?",
+      "heading": "Let's Find Your Perfect Property",
+      "subtitle": "Schedule a private viewing or consultation to discuss available options with our team.",
+      "buttonText": "Get in Touch",
+      "imageUrl": "/src/assets/images/cta_keys_banner_1798278606223.jpg"
+    },
+    "about": {
+      "kicker": "About Property World",
+      "heading": "Local Knowledge Built Around Clear Property Decisions",
+      "body": "Property World is a real estate agency located in Okara, Punjab. Use this section in the Owner Admin Panel to share your agency story, years of local service, neighborhood specialties, and team profile.",
+      "highlights": [
+        {
+          "title": "Local Market Coverage",
+          "detail": "Residential colonies, commercial roads, and emerging investment blocks around Okara."
+        },
+        {
+          "title": "Guided Site Visits",
+          "detail": "Coordinated property viewings scheduled directly through our online booking calendar."
+        },
+        {
+          "title": "Document Coordination",
+          "detail": "Structured support for buyer-seller meetings, verification steps, and handover planning."
+        }
+      ],
+      "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg"
+    },
+    "whyChooseUsHeading": {
+      "kicker": "Why Choose Us",
+      "title": "A Clear Process From First Visit to Handover",
+      "subtitle": "Practical guidance focused on real property needs without pressure."
+    },
+    "whyChooseUs": [
+      {
+        "id": "why-1",
+        "title": "Local Area Insight",
+        "description": "Up-to-date familiarity with Okara residential neighborhoods and commercial corridors.",
+        "icon": "map-pin"
+      },
+      {
+        "id": "why-2",
+        "title": "Transparent Discussions",
+        "description": "Direct communication on property condition, ownership status, and transaction steps.",
+        "icon": "shield"
+      },
+      {
+        "id": "why-3",
+        "title": "Scheduled Appointments",
+        "description": "Book an office meeting or guided site visit at a confirmed time slot that fits your schedule.",
+        "icon": "clock"
+      },
+      {
+        "id": "why-4",
+        "title": "Dedicated Negotiation Support",
+        "description": "Balanced representation to help buyers and property owners reach fair agreements.",
+        "icon": "handshake"
+      }
+    ],
+    "galleryHeading": {
+      "kicker": "Visual Showcase",
+      "title": "Property Gallery",
+      "subtitle": "Manage and upload genuine photography of your listings and office directly from the Admin Panel."
+    },
+    "testimonialsHeading": {
+      "kicker": "Testimonials",
+      "title": "What Our Clients Say",
+      "subtitle": "Only verified client reviews approved by the owner appear here."
+    },
+    "bookingHeading": {
+      "kicker": "Appointments",
+      "title": "Book a Viewing or Consultation",
+      "subtitle": "Choose a service, pick an available date and time slot, and receive a unique booking reference."
+    },
+    "contactHeading": {
+      "kicker": "Contact & Location",
+      "title": "Visit Property World in Okara",
+      "subtitle": "Send an inquiry or locate our office directly on Google Maps."
+    },
+    "faqHeading": {
+      "kicker": "Frequently Asked Questions",
+      "title": "Helpful Answers Before You Visit",
+      "subtitle": "Common questions about viewings, listings, and working with Property World."
+    },
+    "footer": {
+      "description": "Real estate advisory, residential & commercial listings, and property consultation in Okara, Punjab.",
+      "copyrightText": "© 2026 Property World. All Rights Reserved.",
+      "privacyNote": "Information submitted through booking and contact forms is used solely by Property World to respond to your inquiry or manage your requested appointment.",
+      "termsNote": "All sample listings shown prior to owner updates are illustrative placeholders. Final availability, dimensions, pricing, and legal documentation are confirmed directly at the office."
+    },
+    "sections": [
+      {
+        "key": "hero",
+        "label": "Hero Showcase",
+        "enabled": true,
+        "order": 0
+      },
+      {
+        "key": "services",
+        "label": "Services",
+        "enabled": true,
+        "order": 1
+      },
+      {
+        "key": "properties",
+        "label": "Featured Properties",
+        "enabled": true,
+        "order": 2
+      },
+      {
+        "key": "ctaBanner",
+        "label": "Call to Action Banner",
+        "enabled": true,
+        "order": 3
+      },
+      {
+        "key": "about",
+        "label": "About the Business",
+        "enabled": true,
+        "order": 4
+      },
+      {
+        "key": "whyChooseUs",
+        "label": "Why Choose Us",
+        "enabled": true,
+        "order": 5
+      },
+      {
+        "key": "gallery",
+        "label": "Image Gallery",
+        "enabled": true,
+        "order": 6
+      },
+      {
+        "key": "testimonials",
+        "label": "Testimonials",
+        "enabled": true,
+        "order": 7
+      },
+      {
+        "key": "booking",
+        "label": "Booking & Appointments",
+        "enabled": true,
+        "order": 8
+      },
+      {
+        "key": "contact",
+        "label": "Contact & Google Maps",
+        "enabled": true,
+        "order": 9
+      },
+      {
+        "key": "faq",
+        "label": "FAQ",
+        "enabled": true,
+        "order": 10
+      },
+      {
+        "key": "footer",
+        "label": "Footer",
+        "enabled": true,
+        "order": 11
+      }
+    ],
+    "services": [
+      {
+        "id": "srv-residential",
+        "title": "Residential Properties",
+        "summary": "Find your ideal home or residential plot.",
+        "description": "Guidance for buying, selling, and renting family houses, modern villas, and residential plots across Okara.",
+        "icon": "home",
+        "iconBg": "#DCEEFF",
+        "iconColor": "#1B56B8",
+        "durationMinutes": 45,
+        "active": true
+      },
+      {
+        "id": "srv-investment",
+        "title": "Investment Properties",
+        "summary": "Evaluate long-term land and growth assets.",
+        "description": "Practical consultations comparing location potential, development timelines, and resale considerations.",
+        "icon": "trending-up",
+        "iconBg": "#FDEFC9",
+        "iconColor": "#B87A14",
+        "durationMinutes": 45,
+        "active": true
+      },
+      {
+        "id": "srv-commercial",
+        "title": "Commercial Spaces",
+        "summary": "Shops, offices, and plaza opportunities.",
+        "description": "Locate retail storefronts, office floors, and commercial plots suited for growing local businesses.",
+        "icon": "building",
+        "iconBg": "#EAE4FC",
+        "iconColor": "#5B3CC4",
+        "durationMinutes": 45,
+        "active": true
+      },
+      {
+        "id": "srv-consulting",
+        "title": "Property Consulting",
+        "summary": "Clear local advice before you commit.",
+        "description": "One-on-one office consultations for valuation discussions, documentation readiness, and transaction planning.",
+        "icon": "handshake",
+        "iconBg": "#DCF5E6",
+        "iconColor": "#1A7F4B",
+        "durationMinutes": 30,
+        "active": true
+      }
+    ],
+    "properties": [
+      {
+        "id": "prop-1",
+        "title": "Contemporary Villa",
+        "listingType": "For Sale",
+        "location": "Okara, Punjab",
+        "priceDisplay": "Price on Request",
+        "bedrooms": null,
+        "bathrooms": null,
+        "areaLabel": "Custom Size",
+        "description": "Editable showcase listing. Update title, neighborhood, room counts, verified price, and photos in the Owner Admin Panel.",
+        "features": [
+          "Modern Elevation",
+          "Private Driveway",
+          "Natural Daylight Layout"
+        ],
+        "imageUrl": "/src/assets/images/property_modern_villa_1798278604991.jpg",
+        "featured": true,
+        "active": true,
+        "isPlaceholder": true
+      },
+      {
+        "id": "prop-2",
+        "title": "Family Residence",
+        "listingType": "For Sale",
+        "location": "Okara, Punjab",
+        "priceDisplay": "Price on Request",
+        "bedrooms": null,
+        "bathrooms": null,
+        "areaLabel": "Custom Size",
+        "description": "Editable showcase listing designed for spacious family homes. Replace details with live inventory in Admin.",
+        "features": [
+          "Covered Portico",
+          "Landscaped Front Lawn",
+          "Two-Story Plan"
+        ],
+        "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg",
+        "featured": true,
+        "active": true,
+        "isPlaceholder": true
+      },
+      {
+        "id": "prop-3",
+        "title": "Commercial Plaza Space",
+        "listingType": "Commercial",
+        "location": "Okara, Punjab",
+        "priceDisplay": "Price on Request",
+        "bedrooms": null,
+        "bathrooms": null,
+        "areaLabel": "Custom Size",
+        "description": "Editable showcase listing for commercial offices, showrooms, or retail shops. Update specs and terms in Admin.",
+        "features": [
+          "High-Visibility Frontage",
+          "Glass Curtain Exterior",
+          "Main Road Access"
+        ],
+        "imageUrl": "/src/assets/images/property_commercial_plaza_1798278606201.jpg",
+        "featured": true,
+        "active": true,
+        "isPlaceholder": true
+      },
+      {
+        "id": "prop-4",
+        "title": "Signature Estate Villa",
+        "listingType": "Investment",
+        "location": "Okara, Punjab",
+        "priceDisplay": "Price on Request",
+        "bedrooms": null,
+        "bathrooms": null,
+        "areaLabel": "Custom Size",
+        "description": "Editable showcase listing for premier residential or investment estates. Confirm live status in the Admin Panel.",
+        "features": [
+          "Evening Architectural Lighting",
+          "Outdoor Lounge Deck",
+          "Prime Residential Zone"
+        ],
+        "imageUrl": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+        "featured": true,
+        "active": true,
+        "isPlaceholder": true
+      }
+    ],
+    "gallery": [
+      {
+        "id": "gal-1",
+        "title": "Evening Residence Facade",
+        "caption": "Sample architectural showcase — replace with verified listing photography in Admin.",
+        "altText": "Modern two-story villa illuminated at twilight with pool reflection",
+        "imageUrl": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+        "category": "Residential"
+      },
+      {
+        "id": "gal-2",
+        "title": "Contemporary Villa Exterior",
+        "caption": "Sample modern residential design showcase.",
+        "altText": "White and charcoal contemporary residential villa at dusk",
+        "imageUrl": "/src/assets/images/property_modern_villa_1798278604991.jpg",
+        "category": "Residential"
+      },
+      {
+        "id": "gal-3",
+        "title": "Stone & Slate Family Home",
+        "caption": "Sample family residence exterior.",
+        "altText": "Two-story stone and slate family home with warm porch lighting",
+        "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg",
+        "category": "Residential"
+      },
+      {
+        "id": "gal-4",
+        "title": "Commercial Office Plaza",
+        "caption": "Sample commercial property showcase.",
+        "altText": "Modern illuminated glass commercial office building at blue hour",
+        "imageUrl": "/src/assets/images/property_commercial_plaza_1798278606201.jpg",
+        "category": "Commercial"
+      }
+    ],
+    "testimonials": [],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "question": "How do I schedule a property viewing in Okara?",
+        "answer": "Select a service and preferred date in the Booking section above, choose an available time slot, and submit your contact details to receive a booking reference."
+      },
+      {
+        "id": "faq-2",
+        "question": "Are prices and property specifications confirmed online?",
+        "answer": "Listings marked \"Price on Request\" are confirmed directly during your office consultation or phone call so every figure reflects current market availability."
+      },
+      {
+        "id": "faq-3",
+        "question": "Can I list my residential or commercial property for sale?",
+        "answer": "Yes. Submit your property details through the Contact form or book a Property Consulting appointment to discuss listing your home, plot, or commercial space."
+      },
+      {
+        "id": "faq-4",
+        "question": "Where is Property World located?",
+        "answer": "Our office location pin is linked directly to Google Maps in the Contact & Location section. Confirm our street address and visiting hours before heading over."
+      }
+    ],
+    "design": {
+      "primaryColor": "#081B36",
+      "secondaryColor": "#1B56B8",
+      "accentColor": "#F2B94B",
+      "backgroundColor": "#F6F8FC",
+      "surfaceColor": "#FFFFFF",
+      "textColor": "#0B1D3A",
+      "headingFont": "Plus Jakarta Sans",
+      "bodyFont": "DM Sans",
+      "buttonStyle": "pill",
+      "borderRadius": "lg",
+      "sectionSpacing": "comfortable",
+      "heroStyle": "curved",
+      "headerStyle": "overlay",
+      "footerStyle": "deep-navy",
+      "imageTreatment": "cover"
+    },
+    "seo": {
+      "pageTitle": "Property World — Real Estate Advisory & Listings in Okara",
+      "metaDescription": "Explore residential homes, commercial spaces, and investment properties with Property World in Okara, Punjab. Schedule consultations and site visits online.",
+      "keywords": "Property World Okara, real estate Okara, property dealer Okara, residential properties Punjab, commercial plaza Okara",
+      "canonicalUrl": "",
+      "ogImage": "/src/assets/images/hero_luxury_villa_1798278606902.jpg"
+    }
+  },
+  "published": {
+    "business": {
+      "name": "Property World",
+      "tagline": "Real Estate Advisory & Listings",
+      "category": "Real Estate Agency",
+      "locationLabel": "Okara, Punjab, Pakistan",
+      "address": "Okara, Punjab, Pakistan — add exact street address in Admin",
+      "addressIsPlaceholder": true,
+      "phone": "",
+      "phoneIsPlaceholder": true,
+      "whatsapp": "",
+      "email": "",
+      "emailIsPlaceholder": true,
+      "officeHours": "Mon – Sat, 9:00 AM – 6:00 PM",
+      "googleMapsUrl": "https://maps.app.goo.gl/d17z3wtuTgh1Udpa9",
+      "latitude": 30.793537,
+      "longitude": 73.466032,
+      "socialLinks": {
+        "facebook": "",
+        "instagram": "",
+        "youtube": "",
+        "linkedin": ""
+      }
+    },
+    "hero": {
+      "kicker": "Trusted Property Advisory in Okara",
+      "headingLine1": "Find Your Ideal",
+      "headingAccent": "Property Today",
+      "subtitle": "Explore residential homes, commercial spaces, and investment opportunities across Okara and nearby communities with transparent local guidance.",
+      "primaryCtaText": "Explore Properties",
+      "secondaryCtaText": "Book Consultation",
+      "backgroundImage": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+      "trustCaption": "Serving buyers, sellers & investors in Okara, Punjab",
+      "badgeTitle": "Verified",
+      "badgeSubtitle": "Local Guidance",
+      "showBadge": true
+    },
+    "servicesHeading": {
+      "kicker": "Our Services",
+      "title": "What We",
+      "highlight": "Offer",
+      "subtitle": "Comprehensive real estate solutions tailored to your goals in Okara."
+    },
+    "propertiesHeading": {
+      "kicker": "Featured Listings",
+      "title": "Our Featured",
+      "highlight": "Properties",
+      "subtitle": "Sample showcase listings ready for the owner to replace with active inventory and verified pricing."
+    },
+    "ctaBanner": {
+      "kicker": "Ready to Move?",
+      "heading": "Let's Find Your Perfect Property",
+      "subtitle": "Schedule a private viewing or consultation to discuss available options with our team.",
+      "buttonText": "Get in Touch",
+      "imageUrl": "/src/assets/images/cta_keys_banner_1798278606223.jpg"
+    },
+    "about": {
+      "kicker": "About Property World",
+      "heading": "Local Knowledge Built Around Clear Property Decisions",
+      "body": "Property World is a real estate agency located in Okara, Punjab. Use this section in the Owner Admin Panel to share your agency story, years of local service, neighborhood specialties, and team profile.",
+      "highlights": [
+        {
+          "title": "Local Market Coverage",
+          "detail": "Residential colonies, commercial roads, and emerging investment blocks around Okara."
+        },
+        {
+          "title": "Guided Site Visits",
+          "detail": "Coordinated property viewings scheduled directly through our online booking calendar."
+        },
+        {
+          "title": "Document Coordination",
+          "detail": "Structured support for buyer-seller meetings, verification steps, and handover planning."
+        }
+      ],
+      "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg"
+    },
+    "whyChooseUsHeading": {
+      "kicker": "Why Choose Us",
+      "title": "A Clear Process From First Visit to Handover",
+      "subtitle": "Practical guidance focused on real property needs without pressure."
+    },
+    "whyChooseUs": [
+      {
+        "id": "why-1",
+        "title": "Local Area Insight",
+        "description": "Up-to-date familiarity with Okara residential neighborhoods and commercial corridors.",
+        "icon": "map-pin"
+      },
+      {
+        "id": "why-2",
+        "title": "Transparent Discussions",
+        "description": "Direct communication on property condition, ownership status, and transaction steps.",
+        "icon": "shield"
+      },
+      {
+        "id": "why-3",
+        "title": "Scheduled Appointments",
+        "description": "Book an office meeting or guided site visit at a confirmed time slot that fits your schedule.",
+        "icon": "clock"
+      },
+      {
+        "id": "why-4",
+        "title": "Dedicated Negotiation Support",
+        "description": "Balanced representation to help buyers and property owners reach fair agreements.",
+        "icon": "handshake"
+      }
+    ],
+    "galleryHeading": {
+      "kicker": "Visual Showcase",
+      "title": "Property Gallery",
+      "subtitle": "Manage and upload genuine photography of your listings and office directly from the Admin Panel."
+    },
+    "testimonialsHeading": {
+      "kicker": "Testimonials",
+      "title": "What Our Clients Say",
+      "subtitle": "Only verified client reviews approved by the owner appear here."
+    },
+    "bookingHeading": {
+      "kicker": "Appointments",
+      "title": "Book a Viewing or Consultation",
+      "subtitle": "Choose a service, pick an available date and time slot, and receive a unique booking reference."
+    },
+    "contactHeading": {
+      "kicker": "Contact & Location",
+      "title": "Visit Property World in Okara",
+      "subtitle": "Send an inquiry or locate our office directly on Google Maps."
+    },
+    "faqHeading": {
+      "kicker": "Frequently Asked Questions",
+      "title": "Helpful Answers Before You Visit",
+      "subtitle": "Common questions about viewings, listings, and working with Property World."
+    },
+    "footer": {
+      "description": "Real estate advisory, residential & commercial listings, and property consultation in Okara, Punjab.",
+      "copyrightText": "© 2026 Property World. All Rights Reserved.",
+      "privacyNote": "Information submitted through booking and contact forms is used solely by Property World to respond to your inquiry or manage your requested appointment.",
+      "termsNote": "All sample listings shown prior to owner updates are illustrative placeholders. Final availability, dimensions, pricing, and legal documentation are confirmed directly at the office."
+    },
+    "sections": [
+      {
+        "key": "hero",
+        "label": "Hero Showcase",
+        "enabled": true,
+        "order": 0
+      },
+      {
+        "key": "services",
+        "label": "Services",
+        "enabled": true,
+        "order": 1
+      },
+      {
+        "key": "properties",
+        "label": "Featured Properties",
+        "enabled": true,
+        "order": 2
+      },
+      {
+        "key": "ctaBanner",
+        "label": "Call to Action Banner",
+        "enabled": true,
+        "order": 3
+      },
+      {
+        "key": "about",
+        "label": "About the Business",
+        "enabled": true,
+        "order": 4
+      },
+      {
+        "key": "whyChooseUs",
+        "label": "Why Choose Us",
+        "enabled": true,
+        "order": 5
+      },
+      {
+        "key": "gallery",
+        "label": "Image Gallery",
+        "enabled": true,
+        "order": 6
+      },
+      {
+        "key": "testimonials",
+        "label": "Testimonials",
+        "enabled": true,
+        "order": 7
+      },
+      {
+        "key": "booking",
+        "label": "Booking & Appointments",
+        "enabled": true,
+        "order": 8
+      },
+      {
+        "key": "contact",
+        "label": "Contact & Google Maps",
+        "enabled": true,
+        "order": 9
+      },
+      {
+        "key": "faq",
+        "label": "FAQ",
+        "enabled": true,
+        "order": 10
+      },
+      {
+        "key": "footer",
+        "label": "Footer",
+        "enabled": true,
+        "order": 11
+      }
+    ],
+    "services": [
+      {
+        "id": "srv-residential",
+        "title": "Residential Properties",
+        "summary": "Find your ideal home or residential plot.",
+        "description": "Guidance for buying, selling, and renting family houses, modern villas, and residential plots across Okara.",
+        "icon": "home",
+        "iconBg": "#DCEEFF",
+        "iconColor": "#1B56B8",
+        "durationMinutes": 45,
+        "active": true
+      },
+      {
+        "id": "srv-investment",
+        "title": "Investment Properties",
+        "summary": "Evaluate long-term land and growth assets.",
+        "description": "Practical consultations comparing location potential, development timelines, and resale considerations.",
+        "icon": "trending-up",
+        "iconBg": "#FDEFC9",
+        "iconColor": "#B87A14",
+        "durationMinutes": 45,
+        "active": true
+      },
+      {
+        "id": "srv-commercial",
+        "title": "Commercial Spaces",
+        "summary": "Shops, offices, and plaza opportunities.",
+        "description": "Locate retail storefronts, office floors, and commercial plots suited for growing local businesses.",
+        "icon": "building",
+        "iconBg": "#EAE4FC",
+        "iconColor": "#5B3CC4",
+        "durationMinutes": 45,
+        "active": true
+      },
+      {
+        "id": "srv-consulting",
+        "title": "Property Consulting",
+        "summary": "Clear local advice before you commit.",
+        "description": "One-on-one office consultations for valuation discussions, documentation readiness, and transaction planning.",
+        "icon": "handshake",
+        "iconBg": "#DCF5E6",
+        "iconColor": "#1A7F4B",
+        "durationMinutes": 30,
+        "active": true
+      }
+    ],
+    "properties": [
+      {
+        "id": "prop-1",
+        "title": "Contemporary Villa",
+        "listingType": "For Sale",
+        "location": "Okara, Punjab",
+        "priceDisplay": "Price on Request",
+        "bedrooms": null,
+        "bathrooms": null,
+        "areaLabel": "Custom Size",
+        "description": "Editable showcase listing. Update title, neighborhood, room counts, verified price, and photos in the Owner Admin Panel.",
+        "features": [
+          "Modern Elevation",
+          "Private Driveway",
+          "Natural Daylight Layout"
+        ],
+        "imageUrl": "/src/assets/images/property_modern_villa_1798278604991.jpg",
+        "featured": true,
+        "active": true,
+        "isPlaceholder": true
+      },
+      {
+        "id": "prop-2",
+        "title": "Family Residence",
+        "listingType": "For Sale",
+        "location": "Okara, Punjab",
+        "priceDisplay": "Price on Request",
+        "bedrooms": null,
+        "bathrooms": null,
+        "areaLabel": "Custom Size",
+        "description": "Editable showcase listing designed for spacious family homes. Replace details with live inventory in Admin.",
+        "features": [
+          "Covered Portico",
+          "Landscaped Front Lawn",
+          "Two-Story Plan"
+        ],
+        "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg",
+        "featured": true,
+        "active": true,
+        "isPlaceholder": true
+      },
+      {
+        "id": "prop-3",
+        "title": "Commercial Plaza Space",
+        "listingType": "Commercial",
+        "location": "Okara, Punjab",
+        "priceDisplay": "Price on Request",
+        "bedrooms": null,
+        "bathrooms": null,
+        "areaLabel": "Custom Size",
+        "description": "Editable showcase listing for commercial offices, showrooms, or retail shops. Update specs and terms in Admin.",
+        "features": [
+          "High-Visibility Frontage",
+          "Glass Curtain Exterior",
+          "Main Road Access"
+        ],
+        "imageUrl": "/src/assets/images/property_commercial_plaza_1798278606201.jpg",
+        "featured": true,
+        "active": true,
+        "isPlaceholder": true
+      },
+      {
+        "id": "prop-4",
+        "title": "Signature Estate Villa",
+        "listingType": "Investment",
+        "location": "Okara, Punjab",
+        "priceDisplay": "Price on Request",
+        "bedrooms": null,
+        "bathrooms": null,
+        "areaLabel": "Custom Size",
+        "description": "Editable showcase listing for premier residential or investment estates. Confirm live status in the Admin Panel.",
+        "features": [
+          "Evening Architectural Lighting",
+          "Outdoor Lounge Deck",
+          "Prime Residential Zone"
+        ],
+        "imageUrl": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+        "featured": true,
+        "active": true,
+        "isPlaceholder": true
+      }
+    ],
+    "gallery": [
+      {
+        "id": "gal-1",
+        "title": "Evening Residence Facade",
+        "caption": "Sample architectural showcase — replace with verified listing photography in Admin.",
+        "altText": "Modern two-story villa illuminated at twilight with pool reflection",
+        "imageUrl": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+        "category": "Residential"
+      },
+      {
+        "id": "gal-2",
+        "title": "Contemporary Villa Exterior",
+        "caption": "Sample modern residential design showcase.",
+        "altText": "White and charcoal contemporary residential villa at dusk",
+        "imageUrl": "/src/assets/images/property_modern_villa_1798278604991.jpg",
+        "category": "Residential"
+      },
+      {
+        "id": "gal-3",
+        "title": "Stone & Slate Family Home",
+        "caption": "Sample family residence exterior.",
+        "altText": "Two-story stone and slate family home with warm porch lighting",
+        "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg",
+        "category": "Residential"
+      },
+      {
+        "id": "gal-4",
+        "title": "Commercial Office Plaza",
+        "caption": "Sample commercial property showcase.",
+        "altText": "Modern illuminated glass commercial office building at blue hour",
+        "imageUrl": "/src/assets/images/property_commercial_plaza_1798278606201.jpg",
+        "category": "Commercial"
+      }
+    ],
+    "testimonials": [],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "question": "How do I schedule a property viewing in Okara?",
+        "answer": "Select a service and preferred date in the Booking section above, choose an available time slot, and submit your contact details to receive a booking reference."
+      },
+      {
+        "id": "faq-2",
+        "question": "Are prices and property specifications confirmed online?",
+        "answer": "Listings marked \"Price on Request\" are confirmed directly during your office consultation or phone call so every figure reflects current market availability."
+      },
+      {
+        "id": "faq-3",
+        "question": "Can I list my residential or commercial property for sale?",
+        "answer": "Yes. Submit your property details through the Contact form or book a Property Consulting appointment to discuss listing your home, plot, or commercial space."
+      },
+      {
+        "id": "faq-4",
+        "question": "Where is Property World located?",
+        "answer": "Our office location pin is linked directly to Google Maps in the Contact & Location section. Confirm our street address and visiting hours before heading over."
+      }
+    ],
+    "design": {
+      "primaryColor": "#081B36",
+      "secondaryColor": "#1B56B8",
+      "accentColor": "#F2B94B",
+      "backgroundColor": "#F6F8FC",
+      "surfaceColor": "#FFFFFF",
+      "textColor": "#0B1D3A",
+      "headingFont": "Plus Jakarta Sans",
+      "bodyFont": "DM Sans",
+      "buttonStyle": "pill",
+      "borderRadius": "lg",
+      "sectionSpacing": "comfortable",
+      "heroStyle": "curved",
+      "headerStyle": "overlay",
+      "footerStyle": "deep-navy",
+      "imageTreatment": "cover"
+    },
+    "seo": {
+      "pageTitle": "Property World — Real Estate Advisory & Listings in Okara",
+      "metaDescription": "Explore residential homes, commercial spaces, and investment properties with Property World in Okara, Punjab. Schedule consultations and site visits online.",
+      "keywords": "Property World Okara, real estate Okara, property dealer Okara, residential properties Punjab, commercial plaza Okara",
+      "canonicalUrl": "",
+      "ogImage": "/src/assets/images/hero_luxury_villa_1798278606902.jpg"
+    }
+  },
+  "publishedVersionNumber": 1,
+  "publishedAt": "2026-12-26T16:10:51.312Z",
+  "hasUnpublishedChanges": false,
+  "versions": [
+    {
+      "id": "8bfba538-eb34-4386-ae03-41088c90b0da",
+      "versionNumber": 1,
+      "label": "Initial launch version",
+      "publishedAt": "2026-12-26T16:10:51.312Z",
+      "publishedBy": "system",
+      "snapshot": {
+        "business": {
+          "name": "Property World",
+          "tagline": "Real Estate Advisory & Listings",
+          "category": "Real Estate Agency",
+          "locationLabel": "Okara, Punjab, Pakistan",
+          "address": "Okara, Punjab, Pakistan — add exact street address in Admin",
+          "addressIsPlaceholder": true,
+          "phone": "",
+          "phoneIsPlaceholder": true,
+          "whatsapp": "",
+          "email": "",
+          "emailIsPlaceholder": true,
+          "officeHours": "Mon – Sat, 9:00 AM – 6:00 PM",
+          "googleMapsUrl": "https://maps.app.goo.gl/d17z3wtuTgh1Udpa9",
+          "latitude": 30.793537,
+          "longitude": 73.466032,
+          "socialLinks": {
+            "facebook": "",
+            "instagram": "",
+            "youtube": "",
+            "linkedin": ""
+          }
+        },
+        "hero": {
+          "kicker": "Trusted Property Advisory in Okara",
+          "headingLine1": "Find Your Ideal",
+          "headingAccent": "Property Today",
+          "subtitle": "Explore residential homes, commercial spaces, and investment opportunities across Okara and nearby communities with transparent local guidance.",
+          "primaryCtaText": "Explore Properties",
+          "secondaryCtaText": "Book Consultation",
+          "backgroundImage": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+          "trustCaption": "Serving buyers, sellers & investors in Okara, Punjab",
+          "badgeTitle": "Verified",
+          "badgeSubtitle": "Local Guidance",
+          "showBadge": true
+        },
+        "servicesHeading": {
+          "kicker": "Our Services",
+          "title": "What We",
+          "highlight": "Offer",
+          "subtitle": "Comprehensive real estate solutions tailored to your goals in Okara."
+        },
+        "propertiesHeading": {
+          "kicker": "Featured Listings",
+          "title": "Our Featured",
+          "highlight": "Properties",
+          "subtitle": "Sample showcase listings ready for the owner to replace with active inventory and verified pricing."
+        },
+        "ctaBanner": {
+          "kicker": "Ready to Move?",
+          "heading": "Let's Find Your Perfect Property",
+          "subtitle": "Schedule a private viewing or consultation to discuss available options with our team.",
+          "buttonText": "Get in Touch",
+          "imageUrl": "/src/assets/images/cta_keys_banner_1798278606223.jpg"
+        },
+        "about": {
+          "kicker": "About Property World",
+          "heading": "Local Knowledge Built Around Clear Property Decisions",
+          "body": "Property World is a real estate agency located in Okara, Punjab. Use this section in the Owner Admin Panel to share your agency story, years of local service, neighborhood specialties, and team profile.",
+          "highlights": [
+            {
+              "title": "Local Market Coverage",
+              "detail": "Residential colonies, commercial roads, and emerging investment blocks around Okara."
+            },
+            {
+              "title": "Guided Site Visits",
+              "detail": "Coordinated property viewings scheduled directly through our online booking calendar."
+            },
+            {
+              "title": "Document Coordination",
+              "detail": "Structured support for buyer-seller meetings, verification steps, and handover planning."
+            }
+          ],
+          "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg"
+        },
+        "whyChooseUsHeading": {
+          "kicker": "Why Choose Us",
+          "title": "A Clear Process From First Visit to Handover",
+          "subtitle": "Practical guidance focused on real property needs without pressure."
+        },
+        "whyChooseUs": [
+          {
+            "id": "why-1",
+            "title": "Local Area Insight",
+            "description": "Up-to-date familiarity with Okara residential neighborhoods and commercial corridors.",
+            "icon": "map-pin"
+          },
+          {
+            "id": "why-2",
+            "title": "Transparent Discussions",
+            "description": "Direct communication on property condition, ownership status, and transaction steps.",
+            "icon": "shield"
+          },
+          {
+            "id": "why-3",
+            "title": "Scheduled Appointments",
+            "description": "Book an office meeting or guided site visit at a confirmed time slot that fits your schedule.",
+            "icon": "clock"
+          },
+          {
+            "id": "why-4",
+            "title": "Dedicated Negotiation Support",
+            "description": "Balanced representation to help buyers and property owners reach fair agreements.",
+            "icon": "handshake"
+          }
+        ],
+        "galleryHeading": {
+          "kicker": "Visual Showcase",
+          "title": "Property Gallery",
+          "subtitle": "Manage and upload genuine photography of your listings and office directly from the Admin Panel."
+        },
+        "testimonialsHeading": {
+          "kicker": "Testimonials",
+          "title": "What Our Clients Say",
+          "subtitle": "Only verified client reviews approved by the owner appear here."
+        },
+        "bookingHeading": {
+          "kicker": "Appointments",
+          "title": "Book a Viewing or Consultation",
+          "subtitle": "Choose a service, pick an available date and time slot, and receive a unique booking reference."
+        },
+        "contactHeading": {
+          "kicker": "Contact & Location",
+          "title": "Visit Property World in Okara",
+          "subtitle": "Send an inquiry or locate our office directly on Google Maps."
+        },
+        "faqHeading": {
+          "kicker": "Frequently Asked Questions",
+          "title": "Helpful Answers Before You Visit",
+          "subtitle": "Common questions about viewings, listings, and working with Property World."
+        },
+        "footer": {
+          "description": "Real estate advisory, residential & commercial listings, and property consultation in Okara, Punjab.",
+          "copyrightText": "© 2026 Property World. All Rights Reserved.",
+          "privacyNote": "Information submitted through booking and contact forms is used solely by Property World to respond to your inquiry or manage your requested appointment.",
+          "termsNote": "All sample listings shown prior to owner updates are illustrative placeholders. Final availability, dimensions, pricing, and legal documentation are confirmed directly at the office."
+        },
+        "sections": [
+          {
+            "key": "hero",
+            "label": "Hero Showcase",
+            "enabled": true,
+            "order": 0
+          },
+          {
+            "key": "services",
+            "label": "Services",
+            "enabled": true,
+            "order": 1
+          },
+          {
+            "key": "properties",
+            "label": "Featured Properties",
+            "enabled": true,
+            "order": 2
+          },
+          {
+            "key": "ctaBanner",
+            "label": "Call to Action Banner",
+            "enabled": true,
+            "order": 3
+          },
+          {
+            "key": "about",
+            "label": "About the Business",
+            "enabled": true,
+            "order": 4
+          },
+          {
+            "key": "whyChooseUs",
+            "label": "Why Choose Us",
+            "enabled": true,
+            "order": 5
+          },
+          {
+            "key": "gallery",
+            "label": "Image Gallery",
+            "enabled": true,
+            "order": 6
+          },
+          {
+            "key": "testimonials",
+            "label": "Testimonials",
+            "enabled": true,
+            "order": 7
+          },
+          {
+            "key": "booking",
+            "label": "Booking & Appointments",
+            "enabled": true,
+            "order": 8
+          },
+          {
+            "key": "contact",
+            "label": "Contact & Google Maps",
+            "enabled": true,
+            "order": 9
+          },
+          {
+            "key": "faq",
+            "label": "FAQ",
+            "enabled": true,
+            "order": 10
+          },
+          {
+            "key": "footer",
+            "label": "Footer",
+            "enabled": true,
+            "order": 11
+          }
+        ],
+        "services": [
+          {
+            "id": "srv-residential",
+            "title": "Residential Properties",
+            "summary": "Find your ideal home or residential plot.",
+            "description": "Guidance for buying, selling, and renting family houses, modern villas, and residential plots across Okara.",
+            "icon": "home",
+            "iconBg": "#DCEEFF",
+            "iconColor": "#1B56B8",
+            "durationMinutes": 45,
+            "active": true
+          },
+          {
+            "id": "srv-investment",
+            "title": "Investment Properties",
+            "summary": "Evaluate long-term land and growth assets.",
+            "description": "Practical consultations comparing location potential, development timelines, and resale considerations.",
+            "icon": "trending-up",
+            "iconBg": "#FDEFC9",
+            "iconColor": "#B87A14",
+            "durationMinutes": 45,
+            "active": true
+          },
+          {
+            "id": "srv-commercial",
+            "title": "Commercial Spaces",
+            "summary": "Shops, offices, and plaza opportunities.",
+            "description": "Locate retail storefronts, office floors, and commercial plots suited for growing local businesses.",
+            "icon": "building",
+            "iconBg": "#EAE4FC",
+            "iconColor": "#5B3CC4",
+            "durationMinutes": 45,
+            "active": true
+          },
+          {
+            "id": "srv-consulting",
+            "title": "Property Consulting",
+            "summary": "Clear local advice before you commit.",
+            "description": "One-on-one office consultations for valuation discussions, documentation readiness, and transaction planning.",
+            "icon": "handshake",
+            "iconBg": "#DCF5E6",
+            "iconColor": "#1A7F4B",
+            "durationMinutes": 30,
+            "active": true
+          }
+        ],
+        "properties": [
+          {
+            "id": "prop-1",
+            "title": "Contemporary Villa",
+            "listingType": "For Sale",
+            "location": "Okara, Punjab",
+            "priceDisplay": "Price on Request",
+            "bedrooms": null,
+            "bathrooms": null,
+            "areaLabel": "Custom Size",
+            "description": "Editable showcase listing. Update title, neighborhood, room counts, verified price, and photos in the Owner Admin Panel.",
+            "features": [
+              "Modern Elevation",
+              "Private Driveway",
+              "Natural Daylight Layout"
+            ],
+            "imageUrl": "/src/assets/images/property_modern_villa_1798278604991.jpg",
+            "featured": true,
+            "active": true,
+            "isPlaceholder": true
+          },
+          {
+            "id": "prop-2",
+            "title": "Family Residence",
+            "listingType": "For Sale",
+            "location": "Okara, Punjab",
+            "priceDisplay": "Price on Request",
+            "bedrooms": null,
+            "bathrooms": null,
+            "areaLabel": "Custom Size",
+            "description": "Editable showcase listing designed for spacious family homes. Replace details with live inventory in Admin.",
+            "features": [
+              "Covered Portico",
+              "Landscaped Front Lawn",
+              "Two-Story Plan"
+            ],
+            "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg",
+            "featured": true,
+            "active": true,
+            "isPlaceholder": true
+          },
+          {
+            "id": "prop-3",
+            "title": "Commercial Plaza Space",
+            "listingType": "Commercial",
+            "location": "Okara, Punjab",
+            "priceDisplay": "Price on Request",
+            "bedrooms": null,
+            "bathrooms": null,
+            "areaLabel": "Custom Size",
+            "description": "Editable showcase listing for commercial offices, showrooms, or retail shops. Update specs and terms in Admin.",
+            "features": [
+              "High-Visibility Frontage",
+              "Glass Curtain Exterior",
+              "Main Road Access"
+            ],
+            "imageUrl": "/src/assets/images/property_commercial_plaza_1798278606201.jpg",
+            "featured": true,
+            "active": true,
+            "isPlaceholder": true
+          },
+          {
+            "id": "prop-4",
+            "title": "Signature Estate Villa",
+            "listingType": "Investment",
+            "location": "Okara, Punjab",
+            "priceDisplay": "Price on Request",
+            "bedrooms": null,
+            "bathrooms": null,
+            "areaLabel": "Custom Size",
+            "description": "Editable showcase listing for premier residential or investment estates. Confirm live status in the Admin Panel.",
+            "features": [
+              "Evening Architectural Lighting",
+              "Outdoor Lounge Deck",
+              "Prime Residential Zone"
+            ],
+            "imageUrl": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+            "featured": true,
+            "active": true,
+            "isPlaceholder": true
+          }
+        ],
+        "gallery": [
+          {
+            "id": "gal-1",
+            "title": "Evening Residence Facade",
+            "caption": "Sample architectural showcase — replace with verified listing photography in Admin.",
+            "altText": "Modern two-story villa illuminated at twilight with pool reflection",
+            "imageUrl": "/src/assets/images/hero_luxury_villa_1798278606902.jpg",
+            "category": "Residential"
+          },
+          {
+            "id": "gal-2",
+            "title": "Contemporary Villa Exterior",
+            "caption": "Sample modern residential design showcase.",
+            "altText": "White and charcoal contemporary residential villa at dusk",
+            "imageUrl": "/src/assets/images/property_modern_villa_1798278604991.jpg",
+            "category": "Residential"
+          },
+          {
+            "id": "gal-3",
+            "title": "Stone & Slate Family Home",
+            "caption": "Sample family residence exterior.",
+            "altText": "Two-story stone and slate family home with warm porch lighting",
+            "imageUrl": "/src/assets/images/property_family_home_1798278606370.jpg",
+            "category": "Residential"
+          },
+          {
+            "id": "gal-4",
+            "title": "Commercial Office Plaza",
+            "caption": "Sample commercial property showcase.",
+            "altText": "Modern illuminated glass commercial office building at blue hour",
+            "imageUrl": "/src/assets/images/property_commercial_plaza_1798278606201.jpg",
+            "category": "Commercial"
+          }
+        ],
+        "testimonials": [],
+        "faqs": [
+          {
+            "id": "faq-1",
+            "question": "How do I schedule a property viewing in Okara?",
+            "answer": "Select a service and preferred date in the Booking section above, choose an available time slot, and submit your contact details to receive a booking reference."
+          },
+          {
+            "id": "faq-2",
+            "question": "Are prices and property specifications confirmed online?",
+            "answer": "Listings marked \"Price on Request\" are confirmed directly during your office consultation or phone call so every figure reflects current market availability."
+          },
+          {
+            "id": "faq-3",
+            "question": "Can I list my residential or commercial property for sale?",
+            "answer": "Yes. Submit your property details through the Contact form or book a Property Consulting appointment to discuss listing your home, plot, or commercial space."
+          },
+          {
+            "id": "faq-4",
+            "question": "Where is Property World located?",
+            "answer": "Our office location pin is linked directly to Google Maps in the Contact & Location section. Confirm our street address and visiting hours before heading over."
+          }
+        ],
+        "design": {
+          "primaryColor": "#081B36",
+          "secondaryColor": "#1B56B8",
+          "accentColor": "#F2B94B",
+          "backgroundColor": "#F6F8FC",
+          "surfaceColor": "#FFFFFF",
+          "textColor": "#0B1D3A",
+          "headingFont": "Plus Jakarta Sans",
+          "bodyFont": "DM Sans",
+          "buttonStyle": "pill",
+          "borderRadius": "lg",
+          "sectionSpacing": "comfortable",
+          "heroStyle": "curved",
+          "headerStyle": "overlay",
+          "footerStyle": "deep-navy",
+          "imageTreatment": "cover"
+        },
+        "seo": {
+          "pageTitle": "Property World — Real Estate Advisory & Listings in Okara",
+          "metaDescription": "Explore residential homes, commercial spaces, and investment properties with Property World in Okara, Punjab. Schedule consultations and site visits online.",
+          "keywords": "Property World Okara, real estate Okara, property dealer Okara, residential properties Punjab, commercial plaza Okara",
+          "canonicalUrl": "",
+          "ogImage": "/src/assets/images/hero_luxury_villa_1798278606902.jpg"
+        }
+      }
+    }
+  ],
+  "bookingRules": {
+    "slotDurationMinutes": 60,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "openHour": "09:00",
+    "closeHour": "18:00",
+    "maxAdvanceDays": 30,
+    "blockedDates": []
+  },
+  "bookings": [],
+  "inquiries": [],
+  "notificationLogs": [
+    {
+      "channel": "email",
+      "recipient": "mha3366015@gmail.com",
+      "eventType": "booking_completed_customer",
+      "subject": "Booking Update: Completed (PW-1219BB)",
+      "bodyPreview": "Status updated to Completed for Muhammad Hassan Arshad.",
+      "relatedReference": "PW-1219BB",
+      "status": "awaiting_config",
+      "errorMessage": "Resend email credentials are not configured (RESEND_API_KEY, RESEND_FROM_EMAIL).",
+      "id": "3c0ae3b3-8050-444b-bc0c-c7b6c76d96b9",
+      "createdAt": "2026-12-26T18:18:19.769Z"
+    },
+    {
+      "channel": "whatsapp",
+      "recipient": "034567888888",
+      "eventType": "booking_approved_customer",
+      "subject": "WhatsApp Approved & Confirmed (PW-1219BB)",
+      "bodyPreview": "Property World — Your appointment (PW-1219BB) on 2026-12-28 at 09:00 is now: Approved & Confirmed.",
+      "relatedReference": "PW-1219BB",
+      "status": "awaiting_config",
+      "errorMessage": "WhatsApp Cloud API credentials are not configured (WHATSAPP_ACCESS_TOKEN, WHATSAPP_PHONE_NUMBER_ID).",
+      "id": "3bf52df9-728e-4b9f-ab98-400aba18ac47",
+      "createdAt": "2026-12-26T18:18:16.677Z"
+    },
+    {
+      "channel": "email",
+      "recipient": "mha3366015@gmail.com",
+      "eventType": "booking_approved_customer",
+      "subject": "Booking Update: Approved & Confirmed (PW-1219BB)",
+      "bodyPreview": "Status updated to Approved & Confirmed for Muhammad Hassan Arshad.",
+      "relatedReference": "PW-1219BB",
+      "status": "awaiting_config",
+      "errorMessage": "Resend email credentials are not configured (RESEND_API_KEY, RESEND_FROM_EMAIL).",
+      "id": "8f789f50-0bb4-47d0-8ee9-8a06592bf56d",
+      "createdAt": "2026-12-26T18:18:16.676Z"
+    },
+    {
+      "channel": "email",
+      "recipient": "mha3366015@gmail.com",
+      "eventType": "booking_received_customer",
+      "subject": "Booking Request Received (PW-1219BB)",
+      "bodyPreview": "Confirmation email for Muhammad Hassan Arshad (2026-12-28 09:00).",
+      "relatedReference": "PW-1219BB",
+      "status": "awaiting_config",
+      "errorMessage": "Resend email credentials are not configured (RESEND_API_KEY, RESEND_FROM_EMAIL).",
+      "id": "97adf3ec-b8b7-4015-aede-bc086507a081",
+      "createdAt": "2026-12-26T17:55:57.114Z"
+    },
+    {
+      "channel": "email",
+      "recipient": "Owner",
+      "eventType": "booking_created_owner",
+      "subject": "New Booking Request: PW-1219BB",
+      "bodyPreview": "Muhammad Hassan Arshad requested Investment Properties on 2026-12-28 at 09:00.",
+      "relatedReference": "PW-1219BB",
+      "status": "awaiting_config",
+      "errorMessage": "Resend email credentials are not configured (RESEND_API_KEY, RESEND_FROM_EMAIL).",
+      "id": "d387f37b-d5db-4741-96c8-d0f3d7da058f",
+      "createdAt": "2026-12-26T17:55:57.114Z"
+    },
+    {
+      "channel": "whatsapp",
+      "recipient": "Owner WhatsApp (not set)",
+      "eventType": "booking_created_owner",
+      "subject": "New booking PW-1219BB",
+      "bodyPreview": "New Booking — Property World\nReference: PW-1219BB\nClient: Muhammad Hassan Arshad\nPhone: 034567888888\nService: Investment Properties\nDate: 2026-12-28 at 09:00",
+      "relatedReference": "PW-1219BB",
+      "status": "awaiting_config",
+      "errorMessage": "WhatsApp Cloud API credentials are not configured (WHATSAPP_ACCESS_TOKEN, WHATSAPP_PHONE_NUMBER_ID).",
+      "id": "8a257835-e1c1-46b1-93e6-b6884e845e87",
+      "createdAt": "2026-12-26T17:55:57.114Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "f47b6365-4e25-4504-bb1a-67860566f065",
+      "action": "Owner signed in",
+      "category": "auth",
+      "details": "Authenticated admin session started.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:43:01.327Z"
+    },
+    {
+      "id": "0c102357-b058-4ff0-a008-81993b7e5ac2",
+      "action": "Owner password created",
+      "category": "auth",
+      "details": "One-time permanent admin password was set and locked.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:43:01.255Z"
+    },
+    {
+      "id": "8243a8b4-0b73-48b1-b2c1-61cf9f9781dd",
+      "action": "Owner signed in",
+      "category": "auth",
+      "details": "Authenticated admin session started.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:24:27.033Z"
+    },
+    {
+      "id": "bff62d90-6e97-4140-816c-2a5f9ecf8d6f",
+      "action": "Owner signed in",
+      "category": "auth",
+      "details": "Authenticated admin session started.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:19:43.819Z"
+    },
+    {
+      "id": "435cd900-ab71-4aa4-9bd5-5453d79fa76e",
+      "action": "Booking completed",
+      "category": "booking",
+      "details": "PW-1219BB (Muhammad Hassan Arshad) marked completed.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:18:19.769Z"
+    },
+    {
+      "id": "960676c4-576c-4ce3-b23e-2f8fd4cb477d",
+      "action": "Booking approved",
+      "category": "booking",
+      "details": "PW-1219BB (Muhammad Hassan Arshad) marked approved.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:18:16.676Z"
+    },
+    {
+      "id": "fd39eddf-de8b-413c-899c-a785bd4e01ef",
+      "action": "Owner signed in",
+      "category": "auth",
+      "details": "Authenticated admin session started.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:18:01.800Z"
+    },
+    {
+      "id": "10e3113f-ccc0-4eb8-8fbb-6b5e6da0d6f6",
+      "action": "Owner signed in",
+      "category": "auth",
+      "details": "Authenticated admin session started.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:12:53.407Z"
+    },
+    {
+      "id": "32116689-d9f5-4cd9-af9f-6ff0e9d20d97",
+      "action": "Owner signed in",
+      "category": "auth",
+      "details": "Authenticated admin session started.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T18:07:13.874Z"
+    },
+    {
+      "id": "94029bb6-d5e7-402b-9c00-064b5ce1edd4",
+      "action": "New booking received",
+      "category": "booking",
+      "details": "Muhammad Hassan Arshad booked Investment Properties (2026-12-28 09:00, Ref: PW-1219BB).",
+      "actorEmail": "mha3366015@gmail.com",
+      "createdAt": "2026-12-26T17:55:57.113Z"
+    },
+    {
+      "id": "b4d50124-195c-4419-8947-00b887b23962",
+      "action": "Owner signed in",
+      "category": "auth",
+      "details": "Authenticated admin session started.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T17:55:17.968Z"
+    },
+    {
+      "id": "3cc9e642-5066-4822-ada8-048f548d48cb",
+      "action": "Owner password created",
+      "category": "auth",
+      "details": "One-time permanent admin password was set and locked.",
+      "actorEmail": "Owner",
+      "createdAt": "2026-12-26T17:50:41.625Z"
+    },
+    {
+      "id": "b3721da4-9985-443a-89ec-a02d13f7e487",
+      "action": "Workspace initialized",
+      "category": "publish",
+      "details": "Created initial draft and published v1 for Property World (Okara, Punjab).",
+      "actorEmail": "system",
+      "createdAt": "2026-12-26T16:10:51.312Z"
+    }
+  ],
+  "analyticsEvents": [
+    {
+      "id": "eb3ba79e-0b3f-4155-820f-1b32870b5360",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:24:33.598Z"
+    },
+    {
+      "id": "823d97c9-3e30-4df6-87bd-8fa0a3fea4ed",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:23:52.197Z"
+    },
+    {
+      "id": "895dcc66-313b-4ab5-9711-da1fd5571f7b",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:18:50.602Z"
+    },
+    {
+      "id": "5aca2b31-765b-4ded-bc7e-e2e8b9142fd3",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:18:41.734Z"
+    },
+    {
+      "id": "928b6435-a33c-4363-bac0-40868e7c58e4",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:17:37.240Z"
+    },
+    {
+      "id": "06b2a800-f85d-49c6-a454-b34dfb820a9c",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:17:16.882Z"
+    },
+    {
+      "id": "06a724e8-b9c5-43df-a700-8dcb4d5f0ea3",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:16:15.662Z"
+    },
+    {
+      "id": "576ec27c-5f22-4c90-8885-d6484cdad30a",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:07:21.455Z"
+    },
+    {
+      "id": "ed3c6f4c-e4b9-4494-a17e-a297af6967be",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:06:13.381Z"
+    },
+    {
+      "id": "3d8f57d0-eafa-4bb6-89cf-fa90510e7a61",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T18:04:58.660Z"
+    },
+    {
+      "id": "b6c4033f-a65c-4bfe-b872-b7b59c44adf4",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T17:56:17.592Z"
+    },
+    {
+      "id": "5d85cced-5234-4d27-a24c-793b8621e5f7",
+      "eventType": "booking_submitted",
+      "targetId": "srv-investment",
+      "targetLabel": "Investment Properties",
+      "createdAt": "2026-12-26T17:55:57.113Z"
+    },
+    {
+      "id": "7f090a22-1efc-4e75-b59e-2e5281457602",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T17:55:25.542Z"
+    },
+    {
+      "id": "1563b353-b24b-45dd-9af1-adccedb0a06e",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T17:54:52.301Z"
+    },
+    {
+      "id": "1539526b-2b48-4951-90e3-ce961f862e4e",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T17:48:09.507Z"
+    },
+    {
+      "id": "e683e62b-5b77-4550-a882-4bb9e613e08a",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T17:29:00.830Z"
+    },
+    {
+      "id": "30dec0d9-b137-40d8-9983-a845d582e489",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T17:25:11.542Z"
+    },
+    {
+      "id": "1a18f923-daca-4aa0-a259-ce465b3345f6",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T17:24:50.655Z"
+    },
+    {
+      "id": "771dce0c-4f74-4938-a356-51420f640fbb",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T17:24:02.579Z"
+    },
+    {
+      "id": "ff24ffc3-e128-47bc-8247-3f681a5bb900",
+      "eventType": "page_view",
+      "targetId": "/",
+      "targetLabel": "Property World",
+      "createdAt": "2026-12-26T16:14:41.469Z"
+    }
+  ],
+  "media": []
+}

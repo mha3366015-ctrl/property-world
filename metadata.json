@@ -1,0 +1,6 @@
+{
+  "name": "Property World",
+  "description": "Luxury real estate website, appointment booking platform, and secure owner admin panel for Property World in Okara, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
